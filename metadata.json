@@ -1,0 +1,8 @@
+{
+  "name": "Java Hotel Reservation System Project",
+  "description": "An interactive development portal, console terminal simulator, and interactive UML visualizer for a modular Java Hotel Reservation System featuring OOP principles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
